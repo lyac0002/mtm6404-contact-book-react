@@ -1,41 +1,95 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px #ebc5d5;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+h1 {
+  color: #c65383;
+  font-size: 32px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+h2 {
+  color: #a83e6b;
+  margin-top: 30px;
+}
+
+a {
+  color: #b83e73;
+  text-decoration: none;
+  display: inline-block;
+  padding: 12px;
+}
+
+a:hover {
+  color: #762345;
+  background-color: #ffe4ee;
+  border-radius: 10px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #e8b4cb;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #b83e73;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  margin: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #96305d;
+}
+
+p {
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  #root {
+    margin: 15px;
+    padding: 20px;
   }
-  to {
-    transform: rotate(360deg);
+
+  h1 {
+    font-size: 26px;
   }
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+input:focus {
+  outline: 2px solid #c65383;
+  border-color: #c65383;
 }
 
-.card {
-  padding: 2em;
+h1 {
+  letter-spacing: 1px;
 }
 
-.read-the-docs {
-  color: #888;
+nav {
+  background-color: #fff0f5;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+h3 {
+  color: #a83e6b;
+  text-transform: capitalize;
 }
